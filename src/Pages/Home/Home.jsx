@@ -194,9 +194,9 @@ export const Home = () => {
           <AboutComponent />
         </AboutContent>
         <AboutBottom>
-          <AnimatedCounter endNumber={13} title="MEMBRES" prefix="+" icon={<img style={{ height: '100%' }} src="/membres.png" />} />
+          <AnimatedCounter endNumber={14} title="MEMBRES" prefix="+" icon={<img style={{ height: '100%' }} src="/membres.png" />} />
           <AnimatedCounter endNumber={100} title="VAISSEAUX" prefix="+" icon={<img style={{ height: '100%' }} src="/vaisseau.png" />} />
-          <AnimatedCounter endNumber={3} title="PARTENAIRES" prefix="" icon={<img style={{ height: '100%' }} src="/partenaires.png" />} />
+          <AnimatedCounter endNumber={4} title="PARTENAIRES" prefix="" icon={<img style={{ height: '100%' }} src="/partenaires.png" />} />
         </AboutBottom>
       </About>
       <Sections id="Sections" style={{ gridTemplateRows: 'max-content 1fr' }}>
